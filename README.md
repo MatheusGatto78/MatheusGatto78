@@ -23,7 +23,7 @@ Trabalho na interseção entre **software, dados e automação**. Investigo info
   <tr>
     <td width="50%" valign="top">
       <h3>01 / Dados que orientam decisões</h3>
-      <p>Na <strong>Dataside</strong>, atuei como Analista de Suporte de Dados: valido informações em SQL Server, investigo inconsistências e apoio a resolução de incidentes. Minha experiência também inclui automações e dashboards internos.</p>
+      <p>Na <strong>Dataside</strong>, atuei como Analista de Suporte de Dados: valido informações em SQL Server, investigo inconsistências e apoio a resolução de incidentes.</p>
     </td>
     <td width="50%" valign="top">
       <h3>02 / Sistemas conectados ao mundo físico</h3>
