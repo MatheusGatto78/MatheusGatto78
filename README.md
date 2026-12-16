@@ -15,8 +15,6 @@
 
 </div>
 
----
-
 ## O que eu construo
 
 Trabalho na interseção entre **software, dados e automação**. Investigo informações em SQL Server, desenvolvo sistemas e conecto Python, visão computacional e hardware para resolver problemas de operação.
@@ -44,14 +42,12 @@ Trabalho na interseção entre **software, dados e automação**. Investigo info
   </tr>
 </table>
 
----
-
 ## Tecnologias que uso
 
 <table width="100%">
-  <tr><td align="right" width="440">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Dados &amp; backend</strong></td><td width="440"><img src="https://img.shields.io/badge/Python-221B36?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Django-221B36?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/SQL_Server-221B36?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/PostgreSQL-221B36?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /></td></tr>
-  <tr><td align="right" width="440">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Web &amp; mobile</strong></td><td width="440"><img src="https://img.shields.io/badge/JavaScript-221B36?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-221B36?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/HTML5-221B36?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-221B36?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/Flutter-221B36?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" /></td></tr>
-  <tr><td align="right" width="440">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Visão &amp; automação</strong></td><td width="440"><img src="https://img.shields.io/badge/OpenCV-221B36?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/Raspberry_Pi-221B36?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" alt="Raspberry Pi" /> <img src="https://img.shields.io/badge/Arduino-221B36?style=flat-square&amp;logo=arduino&amp;logoColor=white" alt="Arduino" /> <img src="https://img.shields.io/badge/Linux-221B36?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" /></td></tr>
+  <tr><td align="left" width="175"><strong>Dados &amp; backend</strong></td><td width="700"><img src="https://img.shields.io/badge/Python-221B36?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Django-221B36?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/SQL_Server-221B36?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/PostgreSQL-221B36?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /></td></tr>
+  <tr><td align="left" width="175"><strong>Web &amp; mobile</strong></td><td width="700"><img src="https://img.shields.io/badge/JavaScript-221B36?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-221B36?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/HTML5-221B36?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-221B36?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/Flutter-221B36?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" /></td></tr>
+  <tr><td align="left" width="175"><strong>Visão &amp; automação</strong></td><td width="700"><img src="https://img.shields.io/badge/OpenCV-221B36?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/Raspberry_Pi-221B36?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white" alt="Raspberry Pi" /> <img src="https://img.shields.io/badge/Arduino-221B36?style=flat-square&amp;logo=arduino&amp;logoColor=white" alt="Arduino" /> <img src="https://img.shields.io/badge/Linux-221B36?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" /></td></tr>
 </table>
 
 ## Certificações
