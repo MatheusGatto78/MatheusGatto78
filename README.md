@@ -63,8 +63,6 @@ Trabalho na interseção entre **software, dados e automação**. Investigo info
   <p><sub>Google Cloud Computing Foundations &nbsp;·&nbsp; Cisco Python Essentials 2 &nbsp;·&nbsp; Microsoft Azure Fundamentals (AZ-900)</sub></p>
 </div>
 
----
-
 ## GitHub em números
 
 <div align="center">
