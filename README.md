@@ -7,6 +7,7 @@
 Desenvolvimento de sistemas · Análise de dados · Visão computacional · Automação
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ver%20reposit%C3%B3rios-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MatheusGatto78?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-Entre%20em%20contato-252B36?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusviniciusgatto@gmail.com)
 
 </div>
 
