@@ -20,6 +20,16 @@ Atuo com **SQL Server, análise de dados e automação**, investigando inconsist
 - Desenvolvedor de sistemas na JCF Tech, com experiência na integração entre hardware e software, montagem de sistemas e automação industrial.
 - Trabalho com visão computacional, APIs, IoT e interfaces voltadas à operação de sistemas.
 
+## Certificações
+
+<div align="center">
+
+| Cloud | Programação | Cloud |
+| :---: | :---: | :---: |
+| <a href="https://www.credly.com/org/google-cloud/badge/google-cloud-computing-foundations-certificate"><img src="https://images.credly.com/images/4dda8ae4-99ee-476c-bca3-6f0adbab42fe/twitter_thumb_201604_image.png" alt="Badge Google Cloud Computing Foundations Certificate" height="105" /></a> | <a href="https://www.credly.com/org/cisco/badge/python-essentials-2"><img src="https://images.credly.com/images/3f802526-7274-4230-91ab-f6d1a35340e6/image.png" alt="Badge Cisco Python Essentials 2" height="105" /></a> | <a href="https://www.credly.com/org/microsoft-certification/badge/microsoft-certified-azure-fundamentals"><img src="https://images.credly.com/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/twitter_thumb_201604_image.png" alt="Badge Microsoft Certified Azure Fundamentals" height="105" /></a> |
+| **Google Cloud Computing Foundations** | **Cisco Python Essentials 2** | **Microsoft Azure Fundamentals (AZ-900)** |
+
+</div>
 
 ## Tecnologias que uso
 
