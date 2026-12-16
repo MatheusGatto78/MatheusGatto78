@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0D1117,55:4C1D95,100:8B5CF6&text=Matheus%20Gatto&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Desenvolvimento%20%7C%20Dados%20%7C%20Automa%C3%A7%C3%A3o&descAlignY=60&descSize=17" alt="Matheus Gatto — Desenvolvimento, Dados e Automação" width="100%" />
 
-### Transformo dados e ideias em sistemas que funcionam no mundo real.
-
-Desenvolvimento de sistemas · Análise de dados · Visão computacional · Automação
+### Desenvolvimento de sistemas · Análise de dados · Visão computacional · Automação
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ver%20reposit%C3%B3rios-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MatheusGatto78?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-Entre%20em%20contato-252B36?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusviniciusgatto@gmail.com)
